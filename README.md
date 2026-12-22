@@ -58,6 +58,19 @@ Open-source **HTTP/HTTPS monitoring and observability platform** built to demons
 
 **Stack:** Python · FastAPI · PostgreSQL · SQLAlchemy · React · TypeScript · Docker · GitHub Actions · Prometheus · Grafana · OpenTelemetry · Tempo · Playwright
 
+### [JC QuantumSSH](https://github.com/jacivaldocarvalho/jc-quantumssh)
+
+**SSH cryptographic auditing and post-quantum readiness toolkit** built to demonstrate security-oriented engineering practices across **Cybersecurity, Cryptography, DevSecOps, IT Infrastructure, and Telecommunications**.
+
+- Python CLI for SSH cryptographic assessment, algorithm inventory, and environment diagnostics.
+- SSH server discovery, cryptographic capability analysis, and key exchange negotiation evidence.
+- Post-quantum cryptography readiness assessment and support for cryptographic agility and migration strategies.
+- Structured cryptographic evidence to support security assessments and infrastructure modernization.
+- GitHub Actions CI covering code quality, automated testing, package builds, and installation validation.
+- Documented architecture, security policies, technical limitations, and an evolutionary roadmap.
+
+**Stack:** Python · OpenSSH · SSH · Post-Quantum Cryptography (PQC) · Pytest · Ruff · GitHub Actions
+
 ### [JC ETLForge](https://github.com/jacivaldocarvalho/jc-etlforge)
 
 Open-source **minimalist ETL framework** built to demonstrate production-oriented engineering practices across **Backend, Data Engineering, DevOps, and Python packaging**.
